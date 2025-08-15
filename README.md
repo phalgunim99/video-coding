@@ -1,4 +1,3 @@
-Of course. Here is a concise README.md file specifically for the provided Python code, designed to be used in Google Colab.
 
 Adaptive Video Codec - Google Colab Instructions
 
@@ -12,11 +11,6 @@ Step 1: Download Test Videos
 
 Copy and paste the following commands into the first cell of your notebook and run it. This will download the required video files into your Colab environment.
 
-code
-Python
-download
-content_copy
-expand_less
 
 !wget https://media.xiph.org/video/derf/akiyo_cif.y4m
 !wget https://media.xiph.org/video/derf/mobile_cif.y4m
